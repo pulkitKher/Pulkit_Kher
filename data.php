@@ -10,6 +10,7 @@ return [
     'socials' => [
         ['icon' => 'linkedin', 'label' => 'LinkedIn', 'handle' => 'pulkit-kher', 'url' => 'https://www.linkedin.com/in/pulkit-kher-100314280/'],
         ['icon' => 'github', 'label' => 'GitHub', 'handle' => 'pulkitKher', 'url' => 'https://github.com/pulkitKher'],
+        ['icon' => 'whatsapp', 'label' => 'WhatsApp', 'handle' => '+91 97845 15898', 'url' => 'https://wa.me/919784515898'],
         ['icon' => 'email', 'label' => 'Email', 'handle' => 'pulkitkher867@gmail.com', 'url' => 'mailto:pulkitkher867@gmail.com'],
     ],
 
