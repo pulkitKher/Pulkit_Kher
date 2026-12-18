@@ -1,3 +1,9 @@
 # Personal source files (the CV contains a phone number)
 *.pdf
 WhatsApp Image*
+
+# Secrets and local Vercel files
+.env
+.env.*
+!.env.example
+.vercel
